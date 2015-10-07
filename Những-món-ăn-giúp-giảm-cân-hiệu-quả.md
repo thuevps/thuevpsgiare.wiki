@@ -16,10 +16,10 @@ Các bài tập thể dục như đi bộ, chạy, đi xe đạp, lắc vòng…
 
 Mọi người tham khảo thêm:
 
-- [url="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php"]cách giảm cân nhanh[/url]
+- <a href="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php">cách giảm cân nhanh</a>
 
-- [url="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php"]thuốc giảm cân[/url]
+- <a href="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php">thuốc giảm cân</a>
 
-- [url="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php"]giảm cân nhanh[/url]
+- <a href="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php">giảm cân nhanh</a>
 
-- [url="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php"]cách giảm cân[/url]
+- <a href="http://htcare.vn/Perfect-Body-cach-giam-can-nhanh-thuoc-giam-can-hieu-qua-an-toan-tot-nhat-cua-my.php">cách giảm cân</a>
